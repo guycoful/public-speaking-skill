@@ -1,11 +1,11 @@
 ---
 name: present
-description: "Presentation & public speaking coach - improve an existing deck or training (pptx, pdf, Gamma, Google Slides, script) right away, build presentations, prepare for talks (on stage or webinar), plan audience engagement, and get stage coaching. Uses persuasion theory, storytelling, body language frameworks from academic course, plus an engagement playbook distilled from real Israeli webinars. Use when user says 'present', 'הרצאה', 'פרזנטציה', 'מצגת', 'דיבור מול קהל', 'וובינר', 'סדנה', 'לשתף את הקהל', 'pitch', or needs help with a talk."
+description: "Presentation & public speaking coach - improve an existing deck or training (pptx, pdf, Gamma, Google Slides, script) right away, build presentations, prepare for talks (on stage or webinar), plan audience engagement, and get stage coaching. Uses persuasion theory, storytelling, body language frameworks from academic course, plus an engagement playbook distilled from real Israeli webinars. Use when user says 'present', 'הרצאה', 'פרזנטציה', 'מצגת', 'דיבור מול קהל', 'וובינר', 'סדנה', 'לשתף את הקהל', 'pitch', 'נתקעתי', 'בלאק אאוט', 'טעיתי מול הקהל', 'איך לא לשנן', 'מתרגש', or needs help with a talk. Also covers delivery: rehearsing without memorizing, recovering from blackouts and mistakes, and managing the room."
 ---
 
 # Present - מאמן הרצאות ופרזנטציות
 
-Interactive presentation coach with 4 modes: improve an existing deck/training, build a presentation, prepare for a talk, and get stage coaching. Based on persuasion theory, storytelling frameworks, non-verbal communication research, and an engagement playbook from real webinars.
+Interactive presentation coach with 4 modes: improve an existing deck/training, build a presentation, prepare for a talk, and get stage coaching. Based on persuasion theory, storytelling frameworks, non-verbal communication research, an engagement playbook from real webinars, and a delivery playbook for rehearsing without memorizing and recovering from blackouts and mistakes.
 
 ## Usage
 
@@ -27,6 +27,7 @@ If no explicit mode, detect from context. **Improve wins over everything else:**
 - "יש לי הרצאה מחר" / "מתכונן לפיץ'" / "הולך לדבר בכנס" → **prep**
 - "איך לעמוד על במה" / "פחד קהל" / "שפת גוף" / "מה עושים עם שאלות" → **coach**
 - "הצ'אט שקט" / "איך לגרום לקהל להשתתף" / "איך להחזיק אותם עד הסוף" → **coach** (engagement playbook)
+- "נתקעתי באמצע" / "בלאק אאוט" / "טעיתי מול הקהל" / "מדברים ביניהם" / "מאבד אותם במעבר לתרגיל" / "איך לא לשנן" / "להגיד שאני מתרגש?" → **coach** (delivery playbook, `references/delivery-and-blackouts.md`)
 - Unclear → ask:
   ```
   מה אתה צריך?
@@ -112,8 +113,10 @@ Produce all of these:
 6. **שקפים חדשים** — full content for every slide you added (title, body, visual direction, speaker note).
 7. **מקורות חסרים** — every number without a source, flagged.
 8. **רשימת קיצוצים** — if it runs long: what to cut first.
+9. **דף הצצה**: one page the speaker can glance at in a second: 2-3 keywords per slide (not sentences), the 3 core messages in one sentence each, a transition line for every switch between slides and a live file/app/exercise, return times for exercises, and one real-life example per message. Put it in the speaker notes too, and say that it must also be printed when the speaker shares a screen other than the slides.
+10. **בנק דוגמאות**: for every core message: one demo and one real-life example from the audience's world. Flag messages that only have a demo. If a recording/transcript exists, list every "I'll show this later" promise and check it was kept.
 
-Read `references/audience-engagement.md` before writing #3-#5.
+Read `references/audience-engagement.md` before writing #3-#5, and `references/delivery-and-blackouts.md` before writing #9-#10.
 
 ### Step 5: Apply to a new version of the file
 
@@ -368,20 +371,27 @@ Save as `[topic]_structure_[YYYY-MM-DD].md` (see Save Location).
 - [ ] CTA ברור
 
 #### 3 ימים לפני
-- [ ] חזרה בקול רם (לא רק בראש!)
-- [ ] חזרה בעמידה
-- [ ] הקלטת וידאו של עצמך + צפייה
+- [ ] חזרות בקול רם ובעמידה: חומר חדש לפחות 3-4, חומר מוכר 2-3
+- [ ] לומדים מסרים, לא מילים. כל מסר בכמה ניסוחים, בלי לשנן
+- [ ] חזרה ראשונה מול חבר שנותן משוב אמיתי
+- [ ] צילום מהצד, וצפייה 3 פעמים: רק תמונה, רק קול, הכל יחד
+- [ ] תרגיל בלאק אאוט: לעצור באמצע משפט, אוויר, לסדר, להגיד מחדש
+- [ ] דף הצצה: 2-3 מילות מפתח לשקף, 3 מסרים במשפט, משפטי מעבר, שעות חזרה מתרגילים
+- [ ] בנק דוגמאות: דוגמה מהחיים לכל מסר, לא רק הדגמה
 - [ ] תיאום ציוד טכני (מקרן, מיקרופון, שלט)
 
 #### יום לפני
 - [ ] חזרה אחרונה — רק פתיחה + סיום (הכי חשוב)
+- [ ] מבחן מוכנות: כל מסר בכמה ניסוחים, כמעט בלי להסתכל בדף
 - [ ] בדיקת לבוש (Hat Theory — מה משדר אמינות + שייכות לקהל)
 - [ ] מנוחה! לא ללמוד חומר חדש
 
 #### שעה לפני
 - [ ] הגעה מוקדמת — בדיקת אולם, ציוד, אקוסטיקה
 - [ ] עמידה באזור הבמה — להתרגל למרחב
-- [ ] נשימות עמוקות + כוס מים
+- [ ] נשימות עמוקות + כוס מים (גם בהישג יד על הבמה: שלוק מים הוא הפסקה טבעית)
+- [ ] דף ההצצה מודפס ליד המקלדת, אם משתפים מסך של משהו שאינו המצגת
+- [ ] לבחור 3 עוגנים בקהל: ימין, אמצע, שמאל
 
 #### אם זה וובינר (תוספת)
 - [ ] שבוע לפני: שאלה בטופס ההרשמה שתהפוך לחלק מההרצאה
@@ -391,6 +401,7 @@ Save as `[topic]_structure_[YYYY-MM-DD].md` (see Save Location).
 - [ ] שעה לפני: קישורים, פרומפטים וקבצים מוכנים בקובץ אחד להדבקה
 - [ ] שעה לפני: לסגור התראות, לבדוק שאין סיסמאות או מידע אישי בשיתוף המסך
 - [ ] שעון גלוי מולך עם שעת הסיום שהבטחת
+- [ ] חלונות המשתתפים צמודים למצלמה. אם לא רואים אף אחד, לבחור אדם מסוים לדבר אליו
 
 ---
 
@@ -426,6 +437,25 @@ Save as `[topic]_structure_[YYYY-MM-DD].md` (see Save Location).
 
 **מה מחזיק אותם עד הסוף:** [one real mechanism: gift, hands-on, unrevealed answer]
 **אם יש מכירה:** [model: declared goal with early disclosure / soft offer after value] + מה הטיפ האחרון אחרי ההצעה
+
+---
+
+### תוכנית חירום: בלאק אאוט וטעות
+
+**3 המסרים במשפט** (מה אומרים כשנתקעים: "מה שחשוב לי שתיקחו מזה הוא..."):
+1. [message 1]
+2. [message 2]
+3. [message 3]
+
+**דוגמה מהחיים לכל מסר:** [one per message, from the audience's world]
+
+**משפטי מעבר ושעות חזרה:** [every switch between slides and a live file/exercise: the sentence + "ב-[HH:MM] חוזרים"]
+
+**פרוטוקול:** אוויר → לסדר את המשפט → להמשיך. 2-3 שניות שקט נראות כמו מחשבה. לא "אה", לא "התבלבלתי". עדיין לא נזכר: "זה ברח לי, אחזור לזה" וממשיכים.
+
+**נתון שגוי שמשפיע על החלטה:** מתקנים ברור: "אמרתי X, אני מתקן: Y".
+
+**להגיד שאני מתרגש?** [fits this forum: yes, lightly / formal or senior forum: no, breathe and continue]
 
 ---
 
@@ -506,6 +536,55 @@ The user describes a challenge or asks for tips. Respond with:
 - DO: Use B key for blank screen during key explanations.
 - DON'T: Put bullet lists and read from them ("death by PowerPoint").
 - Framework: 50ms first impression rule + cognitive load theory.
+
+**"נתקעתי באמצע / בלאק אאוט":**
+- DO: Breathe → arrange the words in your head → continue. 2-3 seconds of silence look like thinking.
+- DO: Use an exit: rephrase ("אגיד את זה רגע אחרת"), go back to the message ("מה שחשוב לי שתיקחו מזה הוא..."), give an example, glance at the cue sheet, sip water.
+- DO: Still blank? "זה ברח לי, אחזור לזה" and move to the next part.
+- DO: Practice it at home: stop mid-sentence on purpose and recover, until silence stops being scary.
+- DON'T: Fill the gap with "אה, אה" or announce "רגע, התבלבלתי". The audience cringes with you.
+- Framework: Blackout protocol (`references/delivery-and-blackouts.md` §7).
+
+**"טעיתי מול הקהל":**
+- DO: Small slip: breathe and continue from where you stopped. No apology.
+- DO: A wrong number that affects a decision: correct it plainly. "אמרתי קודם 15%, אני מתקן: 12%".
+- DO: Joke about it only if you're sure of the room. Formal or senior forum: if in doubt, don't.
+- DON'T: Loop on it. If you keep thinking about the mistake you're 80% in the talk and 20% in the mistake, and the audience feels the 20%.
+- Framework: The audience is busy with itself. They remember how you handled it, not the slip.
+
+**"איך לא לשנן ועדיין לשלוט בטקסט?":**
+- DO: Learn the message of every slide, and say it out loud in a few different wordings.
+- DO: New material: 3-4 rehearsals at least. Familiar material: 2-3, not less. First ones in front of a friend who gives real feedback.
+- DO: Film yourself from the side and watch 3 times: picture only, sound only, everything.
+- DO: Readiness test: you need the pages much less, and every message comes out in more than one wording.
+- DON'T: Memorize word by word. It kills intonation, takes your attention off the room, and one forgotten word brings down the whole chain.
+- Framework: Rehearsal rules (`references/delivery-and-blackouts.md` §2).
+
+**"אנשים מדברים ביניהם באמצע":**
+- DO: Lower your tone and end each sentence going down, like a period. "תהיו איתי", low.
+- DO: Use names: "אבי ואילן, תהיו איתי עכשיו".
+- DO: Or give them a task, so the side talk becomes work.
+- DON'T: Raise your voice or talk over them faster.
+- Framework: Room management (`references/delivery-and-blackouts.md` §9).
+
+**"אני מאבד אותם במעבר בין המצגת לתרגיל / לקובץ":**
+- DO: Set expectations on the schedule at the start: when we talk and when we work.
+- DO: Give a short time frame, in a low tone: "יש לנו 10 דקות על הקובץ, ואז חוזרים".
+- DO: Give a clock time, not a duration: "ב-11:15 כולם חוזרים". A minute before: "חברים, עוד דקה".
+- DO: Write the transition sentence in advance on the cue sheet. Speaker notes disappear when you share another app, so print it.
+- DON'T: Switch screens in silence and start clicking.
+- Framework: Transitions are where flow breaks (`references/delivery-and-blackouts.md` §3, §9).
+
+**"להגיד לקהל שאני מתרגש?":**
+- DO: Usually fine, briefly. It brings people closer.
+- DO: Formal forum with senior people: skip it. Breathe, glance at your notes, sip water, continue.
+- Framework: Match the forum (`references/delivery-and-blackouts.md` §8).
+
+**"אני מדבר למצלמה בלי קהל":**
+- DO: Move the participant windows right next to the camera so your eyes stay on it.
+- DO: If you see no one, picture one specific person (a manager, an ideal client) and talk to them through the lens.
+- DON'T: Talk to "everyone". On camera it's a conversation with one person.
+- Framework: Audience anchors (`references/delivery-and-blackouts.md` §5).
 
 **"איך לפתוח?":**
 - DO: Use an Attention Booster — personal story, shocking stat, thought-provoking question.
@@ -599,10 +678,24 @@ The intersection of both = maximum credibility and chemistry.
 
 ### Body Language Essentials
 - **Eye contact:** 90% of the time. Personal contact 2-3 seconds per person.
+- **Anchors:** a few faces that listen and nod (right, middle, left); move between them and skip whoever is on the phone. Online: participant windows next to the camera.
 - **Hands:** Belly-button height, open, used to emphasize words.
 - **Movement:** Purposeful, toward audience (not pacing nervously).
 - **Proxemics:** Public zone (4-8m) for normal talk, social zone (1-4m) for emphasis/discipline.
 - **Silence:** Dramatic pauses before/after key messages. Silence > "umm."
+
+### Rehearse Messages, Not Words
+- Out loud and standing. New material 3-4 times at least, familiar 2-3.
+- Know the message of each slide and say it in several wordings. Memorizing word by word kills intonation and collapses on one forgotten word.
+- Film from the side, watch 3 times: picture, sound, both.
+- Ready = you need the pages much less and every message has more than one wording.
+- Cue sheet: 2-3 keywords per slide, the 3 messages in one sentence, transition lines, return times, one real-life example per message.
+
+### Blackout & Mistake Protocol
+- Blackout: breathe → arrange → continue. 2-3 seconds of silence look like thinking. No "אה", no "התבלבלתי".
+- Exits: rephrase, return to the message, example, cue sheet, water. Still blank: "אחזור לזה" and move on.
+- Small slip: breathe and continue. Decision-relevant number: correct it plainly. Humor only when sure of the room.
+- Don't loop on a mistake. The audience connects to a speaker who erred and handled it well.
 
 ### Slide Design Rules
 - Max 6 lines per slide. Prefer 0 lines — just an image.
@@ -671,6 +764,7 @@ Gift at the end, hands-on segment, unrevealed answers. Use only hooks that are r
 ### References
 - `references/frameworks-cheatsheet.md` — one-page pull-out of the core frameworks (structure, persuasion table, body language, hostile-question handling, elevator pitch, engagement). Offer it to the user as a printable pre-talk cheat sheet, or consult it for a quick recap of any framework.
 - `references/audience-engagement.md` — engagement playbook distilled from two real Israeli webinars (a sales webinar and a professional community webinar, names removed): warm-up, opening contract, participation ladder, open loops, rule of sources, audience-as-content, live demos, retention hooks, two selling models, Q&A, closing, and what not to copy. Read it whenever the user builds or preps a webinar/workshop, asks how to get the audience involved, or plans to sell at the end of a talk.
+- `references/delivery-and-blackouts.md`: delivery playbook distilled from a webinar on handling blackouts in front of an audience, cross-checked against the transcript of a real training (names removed): mindset, rehearsing messages instead of words, readiness test, cue sheet, examples bank, audience anchors (onsite and on camera), mistakes, the blackout protocol, saying "I'm nervous", side-talkers, and transitions to hands-on work. Read it in prep mode, in coach mode for any delivery question, and in improve mode before writing the cue sheet and examples bank.
 
 ## Important Notes
 
@@ -685,6 +779,7 @@ Gift at the end, hands-on segment, unrevealed answers. Use only hooks that are r
 - **CTA is mandatory** — every presentation must end with a clear call to action
 - **Engagement is planned, not improvised** — every structure includes an engagement map with timed participation points
 - **Respect the clock** — plan content for 80% of the slot; overrunning loses people right before the CTA
+- **Rehearse messages, not words**: every prep includes a cue sheet, a real-life example per message, and a blackout plan
 
 ## Save Location
 
